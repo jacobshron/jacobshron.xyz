@@ -115,11 +115,11 @@ section {
 .letter {
     display: inline-block;
     /* width: 40px; */
-    margin: -4.5px;
+    margin: -1px;
     text-transform: lowercase;
     transition: text-shadow .3s ease-out;
 
-    font-size: 40px;
+    font-size: 20px;
     font-weight: 700;
     line-height: 1.5;
 }
@@ -330,6 +330,13 @@ h5 {
 
     .grid-container article .description {
         width: 95%;
+    }
+
+    iframe {
+        width: 100%; 
+        aspect-ratio: 8.5/11; 
+        border: none; 
+        display: block;
     }
 }
 
