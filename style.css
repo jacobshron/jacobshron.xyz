@@ -477,4 +477,8 @@ figcaption > a:hover {
     .large-fig {
         width: 100%;
     }
+
+    .project-page main {
+        padding: 20px;
+    }
 }
