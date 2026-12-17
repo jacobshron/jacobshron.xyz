@@ -357,7 +357,7 @@ iframe {
 
 #links {
     font-size: 24px;
-    line-height: .25;
+    line-height: .2;
     text-align: end;
 }
 
@@ -480,5 +480,10 @@ figcaption > a:hover {
 
     .project-page main {
         padding: 20px;
+    }
+
+    #footer {
+        font-size: 24px;
+        line-height: .2;
     }
 }
