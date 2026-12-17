@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="/style.css">
+    <title>JACOB SHRON</title>
+    <link rel="icon" type="image/x-icon" href="/assets/J.png"> <!-- Favicon -->
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@100..700&family=Stoke:wght@300;400&display=swap" rel="stylesheet">
+  </head>
+  <body class="project-page">
+    <div id="navbar"></div>
+
+    <script>
+        fetch("/navbar.html")
+            .then(res => res.text())
+            .then(html => {
+                document.getElementById("navbar").innerHTML = html;
+            });
+    </script>
+
+    <main>
+
+        <h1>Map of Wikipedia</h1>
+
+        <figure class="large-fig">
+            <video autoplay loop muted playsinline preload="none" class="tile-wide"><source src="./assets/wikipedia.mp4"></video>
+            <figcaption>Map of Wikipedia made using a BERT language encoder to generate a meaning vector for each article and graphing each one as a point on a plane. The result is a beautufl and illuminating view of the largest reference work ever created. Final project for my Natural Language Processing class.<br><br>Try it out <a href="https://jacobshron.github.io/map-of-wikipedia-100k/">here</a>.</figcaption>
+        </figure>
+    
+    </main>
+
+    <div id="footer"></div>
+    <script>
+        fetch("/footer.html")
+            .then(res => res.text())
+            .then(html => {
+                document.getElementById("footer").innerHTML = html;
+            });
+    </script>
+  </body>
+</html>

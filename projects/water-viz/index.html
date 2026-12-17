@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="/style.css">
+    <title>JACOB SHRON</title>
+    <link rel="icon" type="image/x-icon" href="/assets/J.png"> <!-- Favicon -->
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@100..700&family=Stoke:wght@300;400&display=swap" rel="stylesheet">
+  </head>
+  <body class="project-page">
+    <div id="navbar"></div>
+
+    <script>
+        fetch("/navbar.html")
+            .then(res => res.text())
+            .then(html => {
+                document.getElementById("navbar").innerHTML = html;
+            });
+    </script>
+
+    <main>
+
+        <h1>New York City Water System Exhibit</h1>
+
+        <figure class="large-fig">
+            <img src="./assets/IMG_7481.jpeg">
+        </figure>
+        <div class="gallery">
+          <figure>
+            <video autoplay loop muted playsinline preload="none" class="tile-wide"><source src="./assets/IMG_7490.mp4"></video>
+            <figcaption></figcaption>
+          </figure>
+          <figure>
+            <video autoplay loop muted playsinline preload="none" class="tile-wide"><source src="./assets/IMG_7489.mp4"></video>
+            <figcaption></figcaption>
+          </figure>
+        </div>
+
+        <h2>Online Scrolling Story</h2>
+
+        <figure class="large-fig">
+            <video autoplay loop muted playsinline preload="none" class="tile-wide"><source src="./assets/waterviz_website_recording.mp4"></video>
+            <figcaption>Scrolling data article using interactive maps and charts to tell the story of New York's water. Check it out <a href="https://jacobshron.github.io/water-viz/">here</a>.</figcaption>
+          </figure>
+        <div class="gallery">
+          
+        </div>
+
+
+        <h2>Physical Interactive Map</h2>
+        <p class="project-description">Physical interactive map of NYC's water system to go with the digital data story.</p>
+        <div class="gallery">
+          <figure>
+            <img class=".tile-tall" src="./assets/IMG_7440.jpeg">
+            <figcaption>Reservoirs are represented by 3D-printed basins with transparent laser-cut acrylic face.</figcaption>
+          </figure>
+
+          <figure>
+            <video autoplay loop muted playsinline preload="none" class="tile-wide"><source src="./assets/IMG_7403.mp4"></video>
+            <figcaption>Laser engraving the map on the plywood.</figcaption>
+          </figure>
+          
+          <figure>
+            <img src="./assets/IMG_7441.jpeg">
+          </figure>
+
+          <figure>
+            <video autoplay loop muted playsinline preload="none" class="tile-wide"><source src="./assets/IMG_7411.mp4"></video>
+            <figcaption>Waxing the board to waterproof it.</figcaption>
+          </figure>
+
+          <figure>
+            <video autoplay loop muted playsinline preload="none" class="tile-wide"><source src="./assets/IMG_7443.mp4"></video>
+            <figcaption>Water flows through the reservoirs as it would in real life.</figcaption>
+          </figure>
+
+        </div>
+
+    </main>
+
+    <div id="footer"></div>
+    <script>
+        fetch("/footer.html")
+            .then(res => res.text())
+            .then(html => {
+                document.getElementById("footer").innerHTML = html;
+            });
+    </script>
+  </body>
+</html>
