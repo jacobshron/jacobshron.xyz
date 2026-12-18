@@ -277,7 +277,7 @@ h5 {
     font-size: 28px;
     font-weight: 1000;
     width: 100%;
-    margin-top: 20px;
+    margin-top: 0px;
     margin-bottom: 0px;
     text-align: left;
 }
@@ -304,6 +304,53 @@ h5 {
     margin-top: 0px;
     text-wrap: balance;
     opacity: .9;
+}
+
+.grid-container article .project-card-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(105px, 30%);
+    align-items: start;
+    gap: 16px;
+    width: 100%;
+    padding-top: 20px;
+}
+
+.grid-container article .project-card-copy {
+    min-width: 0;
+}
+
+.grid-container article .project-card-copy .date {
+    width: 100%;
+}
+
+.grid-container article .project-card-copy .description {
+    width: 85%;
+}
+
+.grid-container article .skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family: Helvetica, sans-serif;
+    font-weight: bold;
+    text-align: left;
+}
+
+.grid-container article .skill-tags li {
+    border: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+    border-radius: 999px;
+    padding: 6px 10px;
+    font-size: 12px;
+    line-height: 1.2;
+    max-width: 100%;
+    box-sizing: border-box;
+    text-align: center;
 }
 
 iframe {
