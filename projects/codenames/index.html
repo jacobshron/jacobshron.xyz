@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="/style.css">
+    <title>JACOB SHRON</title>
+    <link rel="icon" type="image/x-icon" href="/assets/J.png"> <!-- Favicon -->
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@100..700&family=Stoke:wght@300;400&display=swap" rel="stylesheet">
+  </head>
+  <body class="project-page">
+    <div id="navbar"></div>
+
+    <script>
+        fetch("/navbar.html")
+            .then(res => res.text())
+            .then(html => {
+                document.getElementById("navbar").innerHTML = html;
+            });
+    </script>
+
+    <main>
+
+        <h1>Codenames</h1>
+
+                <h2>Design &amp; Architecture</h2>
+                <div class="gallery">
+                    <figure>
+                        <img src="./assets/gameplay_flowchart.png" alt="Codenames gameplay flowchart">
+                        <figcaption>Gameplay flowchart.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="./assets/db_schema.png" alt="Codenames database schema">
+                        <figcaption>Database schema.</figcaption>
+                    </figure>
+                </div>
+
+                <h2>Gameplay</h2>
+                <figure class="large-fig">
+                    <video autoplay loop muted playsinline preload="none" class="tile-wide"><source src="./assets/game_start.mp4" type="video/mp4"></video>
+                    <figcaption>Starting a game.</figcaption>
+                </figure>
+                <figure class="large-fig">
+                    <video autoplay loop muted playsinline preload="none" class="tile-wide"><source src="./assets/player_join.mp4" type="video/mp4"></video>
+                    <figcaption>A player joining the game.</figcaption>
+                </figure>
+                <figure class="large-fig">
+                    <video autoplay loop muted playsinline preload="none" class="tile-wide"><source src="./assets/guessing.mp4" type="video/mp4"></video>
+                    <figcaption>Gameplay and guessing.</figcaption>
+                </figure>
+                <figure class="large-fig">
+                    <video autoplay loop muted playsinline preload="none" class="tile-wide"><source src="./assets/game_win.mp4" type="video/mp4"></video>
+                    <figcaption>Winning the game.</figcaption>
+                </figure>
+
+
+    </main>
+
+    <div id="footer"></div>
+    <script>
+        fetch("/footer.html")
+            .then(res => res.text())
+            .then(html => {
+                document.getElementById("footer").innerHTML = html;
+            });
+    </script>
+  </body>
+</html>
