@@ -377,6 +377,16 @@ iframe {
     }
 }
 
+@media (max-width: 700px) {
+    .grid-container article .project-card-content {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .grid-container article .skill-tags {
+        justify-content: flex-start;
+    }
+}
+
 @media (max-width: 800px) {
     iframe {
         width: 100%; 
